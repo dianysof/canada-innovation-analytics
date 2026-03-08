@@ -1,0 +1,13 @@
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+feedparser
+newspaper3k
+beautifulsoup4
+requests
+langchain
+openai
+jupyter
